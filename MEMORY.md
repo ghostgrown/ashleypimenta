@@ -4,6 +4,10 @@ Eleventy portfolio site for Ashley M. Bettencourt-Pimenta. Live at `ashleypiment
 
 > **DreamHost / WordPress history:** the full record of how the old WordPress site was hosted, accessed, and built — plus the shutdown checklist and a rebuild spec — is at **`_backup/dreamhost-wordpress-setup.md`**. Read that before touching anything DreamHost-related.
 
+## Bitcoin Depot PDFs restored (2026-12-09)
+
+The WordPress Bitcoin Depot page had 3 outline buttons under the description (PRE REBRAND, BRAND GUIDELINES, DESKTOP/MOBILE WEBSITE DESIGN zip). The ef8ef3f migration skipped them. Restored the first two as `links:` on `content/projects/bitcoindepot.md`; PDFs served from `src/assets/docs/` (`bitcoin-depot-pre-rebrand.pdf` 2.2 MB, `bitcoin-depot-brand-book.pdf` 10.5 MB, compressed copies from the bettencourt-studios repo, "Internal" dropped from public filenames). The brand book URL is on the BWD Strategic application, keep it stable. Still missing: the website-design zip (not found locally). These PDFs are committed to git, which cuts against the 2026-08-07 "no big PDFs in this repo" note; move to GitHub release assets if she wants the repo slimmed.
+
 ## Stack
 
 - **SSG:** Eleventy 2.x + Nunjucks templates
