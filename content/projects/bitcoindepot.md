@@ -294,6 +294,11 @@ gallery:
     caption: "Billboard Design on Lindbergh Road in Atlanta pre BTM wrap redesign."
     width: "1-1"
 
+links:
+  - label: "PRE REBRAND"
+    url: "/assets/docs/bitcoin-depot-pre-rebrand.pdf"
+  - label: "BRAND GUIDELINES"
+    url: "/assets/docs/bitcoin-depot-brand-book.pdf"
 description: |
   Directed and produced all design and creative assets for Bitcoin Depot, a fast-growing fintech cryptocurrency startup.
 
